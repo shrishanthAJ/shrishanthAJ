@@ -17,11 +17,13 @@ Our team built **Orbit**, an adaptive learning platform for students.
 
 | Project | What it explores | Status |
 | --- | --- | --- |
-| **AgentRealm** | Visual multi-agent workspace for coordinated AI-assisted application development | Local development |
-| **PrintFlow** | QR-based PDF print ordering, pricing, queue management and pickup | Pilot prototype |
-| **Orbit** | Adaptive study plans, source-grounded answers, quizzes and flashcards | Hackathon team project |
+| **AgentRealm** | Visual 3D multi-agent workspace with persistent planning and review workflows, role assignment, testing and isolated previews | Tested local MVP; broader autonomous development is still in progress |
+| **PrintFlow** | QR-based PDF print ordering, customer/shopkeeper/admin workflows, pricing, cash, pickup and queue management | V1.4 local pilot; real payments and printer integration pending |
+| **Orbit** | Team-built learning platform with adaptive plans, source-grounded tutoring, quizzes, flashcards and permission-based group study | Private hosted staging auth/profile verified; newer features tested locally |
+| **BUNK CLASSS** | Timetable and calendar intake with a review step, subject tracking and a 75% attendance target | Native/local browser draft; not a production release |
+| **MyMediChecker** | Windows prototype for local OCR/QR medicine-pack evidence screening, checking available official CDSCO alerts and reports to discuss with pharmacists | Prototype; not an authenticity guarantee or clinically validated |
 
-The application repositories are private while the projects are being developed and evaluated.
+These are ongoing projects, not production-release claims. The existing application repositories are private while development and evaluation continue.
 
 ### 🛠️ Technology I'm exploring
 
